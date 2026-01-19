@@ -1,0 +1,25 @@
+{
+  "name": "ftcm",
+  "version": "1.0.0",
+  "description": "A module that converts from fahrenheit to celsius ",
+  "keywords": [
+    "rca",
+    "temperature",
+    "converter"
+  ],
+  "homepage": "https://github.com/blaisekwizera31-hash/JS-AND-REACT-AND-NODE#readme",
+  "bugs": {
+    "url": "https://github.com/blaisekwizera31-hash/JS-AND-REACT-AND-NODE/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blaisekwizera31-hash/JS-AND-REACT-AND-NODE.git"
+  },
+  "license": "MIT",
+  "author": "Rwanda Coding Academy, Rwanda, Nyabihu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
